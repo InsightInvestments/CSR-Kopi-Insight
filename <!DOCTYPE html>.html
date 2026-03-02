@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CSR Kopi Insight</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f8f6f2;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      color: #4b2e1e;
+      margin-bottom: 10px;
+    }
+
+    p {
+      max-width: 600px;
+      margin: 0 auto 30px auto;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    #qrcode {
+      margin-top: 20px;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>CSR Kopi Insight</h1>
+
+  <p>
+    Dari tangan-tangan petani kopi inilah harapan diracik dan masa depan dibangun.
+    Melalui dukungan dan kepercayaan investasi Anda, para petani binaan kami
+    mendapatkan pendampingan serta kesempatan untuk tumbuh lebih berkelanjutan.
+    <br><br>
+    Pindai QR Code di bawah ini untuk menyaksikan kisah lengkap perjalanan mereka.
+  </p>
+
+  <div id="qrcode"></div>
+
+  <script>
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://www.youtube.com/watch?v=F8qugy3xnns",
+      width: 300,
+      height: 300
+    });
+  </script>
+
+  <div class="footer">
+    © 2026 Insight Investments
+  </div>
+
+</body>
+</html>
